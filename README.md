@@ -60,8 +60,8 @@ ball-collision-simulation/
 ├── requirements.txt
 ├── .gitignore
 └── assets/
-    │   ├── Screenshot.png
-    │   └── simulation.mp4
+        ├── Screenshot.png
+        └── simulation.mp4
 ```
 
 ## Learning Outcomes
