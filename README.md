@@ -59,18 +59,10 @@ ball-collision-simulation/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── LICENSE
 └── assets/
-    ├── screenshots/
-    │   ├── simulation.png
-    │   └── collision-demo.png
-    └── demo/
-        └── ball-collision.gif
+    │   ├── Screenshot.png
+    │   └── simulation.mp4
 ```
-
-## Screenshots
-
-Add screenshots of the running simulation here.
 
 ## Learning Outcomes
 
